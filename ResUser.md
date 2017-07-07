@@ -1,5 +1,3 @@
-## ResUser (/user)
-   
 #### newUser (/user/new )
 > **HTTP REQUEST** : POST
 
