@@ -34,5 +34,6 @@ This is a POST request. It adds a measure of a type defined in an input JSON lik
 "date":""
 }
 ```
+If something go wrong it returns a bad HTTP status.
 
 **WARNING**: date can be empty, because we overwrite it with the date of the server.
