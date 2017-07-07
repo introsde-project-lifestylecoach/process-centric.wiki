@@ -1,4 +1,3 @@
-***
 ##### newGoal (/goal/new/{uid}/{oldTitle})
 > **HTTP REQUEST** : POST
 
