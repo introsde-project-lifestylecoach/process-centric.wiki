@@ -1,4 +1,4 @@
-#### newUser (/user/new )
+##### newUser (/user/new )
 > **HTTP REQUEST** : POST
 
 Generate a new user and persist it into the DB. 
