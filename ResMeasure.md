@@ -21,6 +21,7 @@ It is a GET request with two parameters, the user id and the type. It shows all 
 ```
 If something wrong happen, the call return a bad HTTP status.
 
+***
 ##### newMeasure(/measure/new)
 > **HTTP REQUEST** : POST
 
