@@ -1,3 +1,4 @@
+***
 ##### newGoal (/goal/new/{uid}/{oldTitle})
 > **HTTP REQUEST** : POST
 
@@ -18,6 +19,7 @@ This is a POST request that takes in input two parameters that are the user id a
 
 If something go wrong during the request, it returns a bad HTTP status.
 
+***
 ##### deleteGoal (/goal/delete/{uid}/{title})
 > **HTTP REQUEST** : GET
 
@@ -34,6 +36,7 @@ Otherwise return
 }
 ```
 
+***
 ##### showgoals (/goal/show/{id})
 > **HTTP REQUEST** : GET
 
