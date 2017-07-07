@@ -69,3 +69,4 @@ if there some problem during the request, it return an empty JSON.
 #####  getBmi (/user/bmi/{id})
 > **HTTP REQUEST** : GET
 
+This is a GET request that take as parameter the id of a given user. It returns a JSON who describes the the BMI and other statistics about the user. For doing this we use an external API, all the info about it are visible [HERE]()
