@@ -32,12 +32,25 @@ otherwise return
 }
 ```
 
-
-##### existUser ( /user/exist/{id}
+##### existUser ( /user/exist/{id})
 > **HTTP REQUEST** : GET
-    
+   
+It is a simple GET request that have for parameter the id of the user. It checks if the user exist into the DB, if yes return a JSON like the following:
+```json
+{
+"success":"True"
+}
+```
+Otherwise return
+```json
+{
+"success":"False"
+}
+```
+
 ##### getProfile (/user/profile/{id}
 > **HTTP REQUEST** : GET
+
 
 #####  getBmi (/user/bmi/{id})
 > **HTTP REQUEST** : GET
