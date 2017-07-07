@@ -13,13 +13,15 @@ This is a POST request that takes in input two parameters that are the user id a
 ```
 **WARNING**: the field condition must be mandatorily composed by 3 field that are:
 1. our measure type eg. step, weight, height, ecc.
-2. < or >
+2. '<' or '>'
 3. numeric quantity that is our objective
-  
+
 If something go wrong during the request, it returns a bad HTTP status.
 
 #### deleteGoal (/goal/delete/{uid}/{title})
-> **HTTP REQUEST** : POST
+> **HTTP REQUEST** : GET
+
+
 
 #### showgoals (/goal/show/{id})
-> **HTTP REQUEST** : POST
+> **HTTP REQUEST** : GET
