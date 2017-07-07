@@ -19,7 +19,20 @@ It is a GET request with two parameters, the user id and the type. It shows all 
 }
 ]
 ```
-
+If something wrong happen, the call return a bad HTTP status.
 
 #### newMeasure(/measure/new)
 > **HTTP REQUEST** : POST
+
+This is a POST request. It adds a measure of a type defined in an input JSON like the following one:
+
+```json
+{
+"uid":12345678,
+"measureType":"weight",
+"measureValue":"80",
+"date":""
+}
+```
+
+**WARNING**: date can be empty, because we overwrite it with the date of the server.
