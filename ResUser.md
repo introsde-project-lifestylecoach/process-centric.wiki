@@ -1,8 +1,11 @@
 ## ResUser (/user)
    
-#### **POST REQUEST** newUser (/user/new )
+#### newUser (/user/new )
+> **HTTP REQUEST** : POST
 
-Generate a new user. Is a POST request, that accept a JSON that describes the user. The JSON has the following format 
+Generate a new user and persist it into the DB. 
+It is a POST request, that accept a JSON that describes the user. 
+The JSON has the following format
    
 ```json
 {
@@ -15,9 +18,26 @@ Generate a new user. Is a POST request, that accept a JSON that describes the us
 "hip":"100"
 } 
 ```
+If the process is sucessfull, return the following JSON
+
+```json
+{
+"success":"True"
+}
+```
+otherwise return 
+```json
+{
+"success":"False"
+}
+```
+
 
 ##### existUser ( /user/exist/{id}
+> **HTTP REQUEST** : GET
     
 ##### getProfile (/user/profile/{id}
-   
+> **HTTP REQUEST** : GET
+
 #####  getBmi (/user/bmi/{id})
+> **HTTP REQUEST** : GET
