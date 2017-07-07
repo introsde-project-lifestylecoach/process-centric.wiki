@@ -1,4 +1,4 @@
-#### showByType (/measure/show/{id}/{type})
+##### showByType (/measure/show/{id}/{type})
 > **HTTP REQUEST** : GET
 
 It is a GET request with two parameters, the user id and the type. It shows all the measure of a given type of the user which the parameter id. The result is a JSON containing different measures like the following: 
@@ -21,7 +21,7 @@ It is a GET request with two parameters, the user id and the type. It shows all 
 ```
 If something wrong happen, the call return a bad HTTP status.
 
-#### newMeasure(/measure/new)
+##### newMeasure(/measure/new)
 > **HTTP REQUEST** : POST
 
 This is a POST request. It adds a measure of a type defined in an input JSON like the following one:
