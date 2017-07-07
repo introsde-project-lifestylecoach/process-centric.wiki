@@ -30,6 +30,7 @@ otherwise return
 }
 ```
 
+***
 ##### existUser (/user/exist/{id})
 > **HTTP REQUEST** : GET
    
@@ -46,6 +47,7 @@ Otherwise return
 }
 ```
 
+***
 ##### getProfile (/user/profile/{id}
 > **HTTP REQUEST** : GET
 
@@ -64,6 +66,7 @@ It is a GET request that take in input the id of the user, and return his actual
 ```
 if there some problem during the request, it return an empty JSON.
 
+***
 #####  getBmi (/user/bmi/{id})
 > **HTTP REQUEST** : GET
 
