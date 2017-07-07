@@ -32,7 +32,7 @@ otherwise return
 }
 ```
 
-##### existUser ( /user/exist/{id})
+##### existUser (/user/exist/{id})
 > **HTTP REQUEST** : GET
    
 It is a simple GET request that have for parameter the id of the user. It checks if the user exist into the DB, if yes return a JSON like the following:
@@ -51,6 +51,21 @@ Otherwise return
 ##### getProfile (/user/profile/{id}
 > **HTTP REQUEST** : GET
 
+It is a GET request that take in input the id of the user, and return his actual profile. The profile is in JSON format and contains the following fields:
+
+```json
+{
+"name":"John",
+"surname":"Doe",
+"height":"180",
+"birthdate":"1970/01/01",
+"weight":"80",
+"waist":"90",
+"hip":"100"
+}
+```
+if there some problem during the request, it return an empty JSON.
 
 #####  getBmi (/user/bmi/{id})
 > **HTTP REQUEST** : GET
+
