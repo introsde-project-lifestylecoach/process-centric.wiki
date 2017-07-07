@@ -1,4 +1,3 @@
-# LyfeStyleCoach Wiki
 ##### end-point : https://introsde-lifecoach-p-centric.herokuapp.com
 
 ## Resources
